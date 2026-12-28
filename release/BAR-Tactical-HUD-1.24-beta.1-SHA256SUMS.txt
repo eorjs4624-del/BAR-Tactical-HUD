@@ -1,0 +1,2 @@
+28e8b048657c39f4ba960ee21cdfb977ab68f184f8fa36ead152dd87409bd0d4  BAR-Tactical-HUD-1.24-beta.1-Windows.exe
+60846fd086a63ae68e1a386d222d090c24db4a91ab4f4efc70142d548d489fa8  BAR-Tactical-HUD-1.24-beta.1-Widget.zip
